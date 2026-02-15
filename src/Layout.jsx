@@ -61,7 +61,7 @@ export default function Layout({ children }) {
                 <button
                   key={link.name}
                   onClick={() => scrollToSection(link.href)}
-                  className="text-base lg:text-lg text-slate-600 hover:text-teal-600 font-medium transition-colors"
+                  className="text-slate-600 hover:text-teal-600 font-medium transition-colors"
                 >
                   {link.name}
                 </button>
@@ -71,12 +71,12 @@ export default function Layout({ children }) {
             {/* CTA Buttons */}
             <div className="hidden lg:flex items-center gap-4">
               <a href="tel:+919901658407" className="flex items-center gap-2 text-slate-600 hover:text-teal-600 transition-colors">
-                <Phone className="w-5 h-5" />
-                <span className="font-medium text-base lg:text-lg">+91 99016 58407</span>
+                <Phone className="w-4 h-4" />
+                <span className="font-medium">+91 99016 58407</span>
               </a>
               <Button 
                 onClick={() => scrollToSection('#appointment')}
-                className="bg-gradient-to-r from-teal-600 to-cyan-600 hover:from-teal-700 hover:to-cyan-700 rounded-full px-6 text-base lg:text-lg h-11 lg:h-12"
+                className="bg-gradient-to-r from-teal-600 to-cyan-600 hover:from-teal-700 hover:to-cyan-700 rounded-full px-6"
               >
                 Book Now
               </Button>
@@ -87,7 +87,7 @@ export default function Layout({ children }) {
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               className="lg:hidden p-2 text-slate-600"
             >
-              {isMobileMenuOpen ? <X className="w-7 h-7" /> : <Menu className="w-7 h-7" />}
+              {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
             </button>
           </div>
         </div>
@@ -106,14 +106,14 @@ export default function Layout({ children }) {
                   <button
                     key={link.name}
                     onClick={() => scrollToSection(link.href)}
-                    className="block w-full text-left text-slate-600 hover:text-teal-600 font-medium py-2 text-lg"
+                    className="block w-full text-left text-slate-600 hover:text-teal-600 font-medium py-2"
                   >
                     {link.name}
                   </button>
                 ))}
                 <Button 
                   onClick={() => scrollToSection('#appointment')}
-                  className="w-full bg-gradient-to-r from-teal-600 to-cyan-600 hover:from-teal-700 hover:to-cyan-700 rounded-full h-12 text-base"
+                  className="w-full bg-gradient-to-r from-teal-600 to-cyan-600 hover:from-teal-700 hover:to-cyan-700 rounded-full"
                 >
                   Book Appointment
                 </Button>

@@ -40,11 +40,11 @@ export default function Testimonials() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
         >
-          <span className="text-teal-200 font-semibold text-sm sm:text-base uppercase tracking-wider">Testimonials</span>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white mt-3 mb-4">
+          <span className="text-teal-200 font-semibold text-sm uppercase tracking-wider">Testimonials</span>
+          <h2 className="text-4xl md:text-5xl font-bold text-white mt-3 mb-4">
             What Parents Say
           </h2>
-          <p className="text-teal-100 text-base sm:text-lg md:text-xl leading-relaxed">
+          <p className="text-teal-100 text-lg">
             Don't just take our word for it. Here's what families in Mangalore have to say about us.
           </p>
         </motion.div>
@@ -63,21 +63,21 @@ export default function Testimonials() {
               
               <div className="flex gap-1 mb-4">
                 {[...Array(testimonial.rating)].map((_, i) => (
-                  <Star key={i} className="w-5 h-5 sm:w-6 sm:h-6 text-amber-400 fill-amber-400" />
+                  <Star key={i} className="w-5 h-5 text-amber-400 fill-amber-400" />
                 ))}
               </div>
               
-              <p className="text-slate-600 text-base sm:text-lg leading-relaxed mb-6">"{testimonial.content}"</p>
+              <p className="text-slate-600 leading-relaxed mb-6">"{testimonial.content}"</p>
               
               <div className="flex items-center gap-4">
                 <img 
                   src={testimonial.image} 
                   alt={testimonial.name}
-                  className="w-12 h-12 sm:w-14 sm:h-14 rounded-full object-cover"
+                  className="w-12 h-12 rounded-full object-cover"
                 />
                 <div>
-                  <div className="font-semibold text-base sm:text-lg text-slate-800">{testimonial.name}</div>
-                  <div className="text-sm sm:text-base text-slate-500">{testimonial.role}</div>
+                  <div className="font-semibold text-slate-800">{testimonial.name}</div>
+                  <div className="text-sm text-slate-500">{testimonial.role}</div>
                 </div>
               </div>
             </motion.div>

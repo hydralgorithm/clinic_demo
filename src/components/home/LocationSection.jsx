@@ -36,11 +36,11 @@ export default function LocationSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
         >
-          <span className="text-teal-600 font-semibold text-sm sm:text-base uppercase tracking-wider">Find Us</span>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-slate-800 mt-3 mb-4">
+          <span className="text-teal-600 font-semibold text-sm uppercase tracking-wider">Find Us</span>
+          <h2 className="text-4xl md:text-5xl font-bold text-slate-800 mt-3 mb-4">
             Visit Our Clinic
           </h2>
-          <p className="text-slate-600 text-base sm:text-lg md:text-xl leading-relaxed">
+          <p className="text-slate-600 text-lg">
             Conveniently located in the heart of Mangalore, easily accessible from all parts of the city.
           </p>
         </motion.div>
@@ -62,13 +62,13 @@ export default function LocationSection() {
                 transition={{ delay: index * 0.1 }}
                 className="bg-slate-50 rounded-2xl p-6"
               >
-                <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-gradient-to-br from-teal-500 to-cyan-500 flex items-center justify-center mb-4">
-                  <info.icon className="w-6 h-6 sm:w-7 sm:h-7 text-white" />
+                <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-teal-500 to-cyan-500 flex items-center justify-center mb-4">
+                  <info.icon className="w-6 h-6 text-white" />
                 </div>
-                <h3 className="font-semibold text-base sm:text-lg text-slate-800 mb-3">{info.title}</h3>
+                <h3 className="font-semibold text-slate-800 mb-3">{info.title}</h3>
                 <div className="space-y-1">
                   {info.details.map((detail, i) => (
-                    <p key={i} className="text-slate-600 text-sm sm:text-base">{detail}</p>
+                    <p key={i} className="text-slate-600 text-sm">{detail}</p>
                   ))}
                 </div>
               </motion.div>
@@ -81,15 +81,20 @@ export default function LocationSection() {
               transition={{ delay: 0.4 }}
               className="sm:col-span-2"
             >
-              <a 
-                href="https://www.google.com/maps/search/dental+clinic+hampankatta+mangalore" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center w-full bg-gradient-to-r from-teal-600 to-cyan-600 hover:from-teal-700 hover:to-cyan-700 rounded-xl h-14 text-white font-medium transition-colors"
+              <Button 
+                size="lg"
+                className="w-full bg-gradient-to-r from-teal-600 to-cyan-600 hover:from-teal-700 hover:to-cyan-700 rounded-xl h-14"
+                asChild
               >
-                <Navigation className="w-5 h-5 mr-2" />
-                Get Directions on Google Maps
-              </a>
+                <a 
+                  href="https://www.google.com/maps/search/dental+clinic+hampankatta+mangalore" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                >
+                  <Navigation className="w-5 h-5 mr-2" />
+                  Get Directions on Google Maps
+                </a>
+              </Button>
             </motion.div>
           </motion.div>
           

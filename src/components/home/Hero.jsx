@@ -34,7 +34,7 @@ export default function Hero({ onBookAppointment }) {
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8 }}
           >
-            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-bold leading-[1.1] mb-6">
+            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6">
               <span className="text-slate-800">Healthy Smiles</span>
               <br />
               <span className="bg-gradient-to-r from-teal-600 to-cyan-600 bg-clip-text text-transparent">
@@ -42,7 +42,7 @@ export default function Hero({ onBookAppointment }) {
               </span>
             </h1>
             
-            <p className="text-lg sm:text-xl md:text-2xl text-slate-600 mb-8 max-w-lg leading-relaxed">
+            <p className="text-lg text-slate-600 mb-8 max-w-lg leading-relaxed">
               At Klips N Kids Dental Clinic, we make dental visits fun and stress-free for children. 
               Expert care in a warm, friendly environment designed just for little ones.
             </p>
@@ -51,14 +51,14 @@ export default function Hero({ onBookAppointment }) {
               <Button 
                 size="lg" 
                 onClick={onBookAppointment}
-                className="bg-gradient-to-r from-teal-600 to-cyan-600 hover:from-teal-700 hover:to-cyan-700 text-white px-6 sm:px-8 py-5 sm:py-6 text-base sm:text-lg md:text-xl rounded-full shadow-lg shadow-teal-200 transition-all hover:shadow-xl hover:shadow-teal-300"
+                className="bg-gradient-to-r from-teal-600 to-cyan-600 hover:from-teal-700 hover:to-cyan-700 text-white px-8 py-6 text-lg rounded-full shadow-lg shadow-teal-200 transition-all hover:shadow-xl hover:shadow-teal-300"
               >
                 Book Appointment
               </Button>
               <Button 
                 size="lg" 
                 variant="outline"
-                className="border-2 border-slate-300 text-slate-700 px-6 sm:px-8 py-5 sm:py-6 text-base sm:text-lg md:text-xl rounded-full hover:bg-slate-50"
+                className="border-2 border-slate-300 text-slate-700 px-8 py-6 text-lg rounded-full hover:bg-slate-50"
                 asChild
               >
                 <a href="tel:+919901658407">
@@ -68,20 +68,20 @@ export default function Hero({ onBookAppointment }) {
               </Button>
             </div>
             
-            <div className="mt-12 flex items-center gap-6 sm:gap-8">
+            <div className="mt-12 flex items-center gap-8">
               <div className="text-center">
-                <div className="text-3xl sm:text-4xl md:text-5xl font-bold text-teal-600">15+</div>
-                <div className="text-sm sm:text-base md:text-lg text-slate-500 mt-1">Years Experience</div>
+                <div className="text-3xl font-bold text-teal-600">15+</div>
+                <div className="text-sm text-slate-500">Years Experience</div>
               </div>
               <div className="w-px h-12 bg-slate-200" />
               <div className="text-center">
-                <div className="text-3xl sm:text-4xl md:text-5xl font-bold text-teal-600">10K+</div>
-                <div className="text-sm sm:text-base md:text-lg text-slate-500 mt-1">Happy Kids</div>
+                <div className="text-3xl font-bold text-teal-600">10K+</div>
+                <div className="text-sm text-slate-500">Happy Kids</div>
               </div>
               <div className="w-px h-12 bg-slate-200" />
               <div className="text-center">
-                <div className="text-3xl sm:text-4xl md:text-5xl font-bold text-teal-600">4.9</div>
-                <div className="text-sm sm:text-base md:text-lg text-slate-500 mt-1">Rating</div>
+                <div className="text-3xl font-bold text-teal-600">4.9</div>
+                <div className="text-sm text-slate-500">Rating</div>
               </div>
             </div>
           </motion.div>
@@ -111,8 +111,8 @@ export default function Hero({ onBookAppointment }) {
                   <Sparkles className="w-6 h-6 text-white" />
                 </div>
                 <div>
-                  <div className="font-semibold text-base md:text-lg text-slate-800">Pain-Free</div>
-                  <div className="text-sm md:text-base text-slate-500">Gentle Care</div>
+                  <div className="font-semibold text-slate-800">Pain-Free</div>
+                  <div className="text-sm text-slate-500">Gentle Care</div>
                 </div>
               </motion.div>
             </div>

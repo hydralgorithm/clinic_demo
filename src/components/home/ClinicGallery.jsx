@@ -34,11 +34,11 @@ export default function ClinicGallery() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
         >
-          <span className="text-teal-600 font-semibold text-sm sm:text-base uppercase tracking-wider">Our Clinic</span>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-slate-800 mt-3 mb-4">
+          <span className="text-teal-600 font-semibold text-sm uppercase tracking-wider">Our Clinic</span>
+          <h2 className="text-4xl md:text-5xl font-bold text-slate-800 mt-3 mb-4">
             Take a Look Inside
           </h2>
-          <p className="text-slate-600 text-base sm:text-lg md:text-xl leading-relaxed">
+          <p className="text-slate-600 text-lg">
             Our modern, child-friendly facility is designed to make dental visits comfortable and fun for kids.
           </p>
         </motion.div>
