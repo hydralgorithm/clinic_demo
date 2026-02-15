@@ -1,0 +1,77 @@
+{
+  "name": "Appointment",
+  "type": "object",
+  "properties": {
+    "patient_name": {
+      "type": "string",
+      "description": "Full name of the patient"
+    },
+    "parent_name": {
+      "type": "string",
+      "description": "Parent/Guardian name (for kids)"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "description": "Contact email"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Contact phone number"
+    },
+    "patient_age": {
+      "type": "number",
+      "description": "Age of the patient"
+    },
+    "service": {
+      "type": "string",
+      "enum": [
+        "general_checkup",
+        "teeth_cleaning",
+        "cavity_filling",
+        "orthodontics",
+        "dental_sealants",
+        "fluoride_treatment",
+        "tooth_extraction",
+        "emergency_care",
+        "other"
+      ],
+      "description": "Type of dental service needed"
+    },
+    "preferred_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Preferred appointment date"
+    },
+    "preferred_time": {
+      "type": "string",
+      "enum": [
+        "morning",
+        "afternoon",
+        "evening"
+      ],
+      "description": "Preferred time slot"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional notes or concerns"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "confirmed",
+        "completed",
+        "cancelled"
+      ],
+      "default": "pending",
+      "description": "Appointment status"
+    }
+  },
+  "required": [
+    "patient_name",
+    "phone",
+    "service",
+    "preferred_date"
+  ]
+}
